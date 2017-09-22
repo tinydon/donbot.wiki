@@ -97,7 +97,7 @@ Public Commands:
 * **Mod has Level 3 - 5 commands public and PM**
 * **Bot controller has Level 4 - 5 commands public and PM**
 * **Public has Level 5 commands public and PM only if they're enabled**
-* **Use a 
+
 
 ## Level 1
 ### Owner/Super Commands.
